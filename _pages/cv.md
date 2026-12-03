@@ -27,7 +27,7 @@ RESEARCH EXPERIENCE
 ======
 
 * **Jun 2025 – present: Assistant Research Scientist**, Florida State University, based at the U.S. Naval Research Laboratory, Stennis Space Center, MS, USA
-  * Evaluation of ocean prediction and data assimilation systems, model performance diagnostics, and integration of next-generation satellite observations (including SWOT) into operational ocean forecasting.
+  * Evaluation and validation of ocean prediction systems, model performance diagnostics, and assessment of the integration of next-generation satellite observations (including SWOT) into operational ocean forecasting.
 
 * **Feb 2022 – May 2025: Postdoctoral Fellow**, NASA Jet Propulsion Laboratory, Pasadena, CA, USA (mentors: Lee-Lueng Fu, Matthew R. Archer)
   * Member of the SWOT Calibration/Validation team: development of Python Cal/Val tools and algorithms comparing SWOT SSH and geostrophic velocities with altimeters, moorings, gliders and drifters; error and bias assessment of satellite-derived currents.
@@ -70,7 +70,7 @@ SKILLS
 ======
 
 * **Programming and HPC**: Python, MATLAB, Fortran, Bash; large-scale data processing and algorithm development in Linux/HPC environments; version-controlled scientific software.
-* **Observations and models**: satellite altimetry (SWOT, Jason, Sentinel-3), in-situ data (ADCP, CTD, gliders, drifters); MITgcm, NEMO, HYCOM; variational and Kalman-filter data assimilation; OSSE/OSE; detiding, filtering and spectral analysis.
+* **Observations and models**: satellite altimetry (SWOT, Jason, Sentinel-3), in-situ data (ADCP, CTD, gliders, drifters); MITgcm, NEMO, HYCOM; evaluation of variational and Kalman-filter data assimilation outputs; OSSE/OSE; detiding, filtering and spectral analysis.
 * **Languages**: French and English (fluent), German (intermediate).
 
 PUBLICATIONS
