@@ -30,6 +30,7 @@ Awards
 News
 ---
 * **Oct 2026** — Second edition of GGOSSS held at the ICMPA–UNESCO Chair, University of Abomey-Calavi, Benin ([ggosss.org](https://www.ggosss.org)).
+* **Sep 2026** — Release of [OPERA Ocean Literacy Materials Set One](https://www.unoceanprediction.org/en/news/opera-ocean-literacy-materials-set-one-release), developed by the ICMPA–UNESCO Chair and GGOSSS.
 * **Sep 2026** — Start of my term as Early-Career Member of the SCOR Executive Committee ([announcement](https://scor-int.org/2026/08/27/next-executive-committee-ecs-member-babette-christelle-tchonang/)).
 * **Jul 2026** — Launch of the first OPERA MOOC, [*Fundamentals of Ocean Forecasting*](https://www.futurelearn.com/courses/fundamentals-of-ocean-forecasting), on FutureLearn.
 * **2026** — Paper published: SWOT geostrophic velocity validation against in situ measurements in the California Current, *Earth and Space Science* ([doi](https://doi.org/10.1029/2025EA004424)).
