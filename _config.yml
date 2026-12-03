@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Babette Christelle TCHONANG"
 title_separator          : "-"
 name                     : &name "Babette Christelle TCHONANG"
-description              : &description "personal description"
+description              : &description "Physical oceanographer — operational oceanography, satellite altimetry (SWOT), ocean data assimilation, and ocean science capacity development in Africa"
 url                      : https://babettetchonang.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "babettetchonang/babettetchonang.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Babette Christelle TCHONANG"
   avatar           : "profile.jpg"
-  bio              : "Postdoctoral Research Fellow at NASA Jet Propulsion Laboratory"
-  employer         : #"NASA Jet Propulsion Laboratory"
-  location         : "Pasadena, California"
+  bio              : "Physical oceanographer · Assistant Research Scientist, Florida State University / U.S. Naval Research Laboratory · Founder of GGOSSS"
+  employer         : "Florida State University"
+  location         : "Stennis Space Center, Mississippi, USA"
   pubmed           : 
-  googlescholar    : #"http://yourfullgooglescholarurl.com"
-  email            : "tchonang@jpl.nasa.gov"
+  googlescholar    : "https://scholar.google.com/citations?user=l9jzblIAAAAJ"
+  email            : "bt25g@fsu.edu"
   researchgate     : "https://www.researchgate.net/profile/Babette-Tchonang"
   uri              :
   bitbucket        :
